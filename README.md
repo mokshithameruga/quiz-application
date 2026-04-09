@@ -31,3 +31,14 @@ with multiple-choice questions, tracks your score, and saves results to a leader
 ---
 
 ## 📁 Project Structure
+
+## 📁 Project Structure
+
+```
+quiz_app/
+│
+├── quiz.py          → Main application script
+├── questions.json   → Question bank (add your own questions!)
+├── scores.json      → Auto-generated leaderboard file
+└── README.md        → Project documentation
+```
