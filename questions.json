@@ -1,0 +1,47 @@
+[
+    {
+        "id": 1,
+        "category": "Python Basics",
+        "difficulty": "easy",
+        "question": "Which keyword is used to define a function in Python?",
+        "options": ["func", "def", "define", "function"],
+        "answer": 2,
+        "explanation": "'def' is the keyword used to define a function in Python."
+    },
+    {
+        "id": 2,
+        "category": "Python Basics",
+        "difficulty": "easy",
+        "question": "Which data type stores True or False values?",
+        "options": ["int", "str", "bool", "float"],
+        "answer": 3,
+        "explanation": "'bool' data type holds True or False values."
+    },
+    {
+        "id": 3,
+        "category": "Python Basics",
+        "difficulty": "medium",
+        "question": "What is the output of: print(type([]))?",
+        "options": ["<class 'tuple'>", "<class 'dict'>", "<class 'set'>", "<class 'list'>"],
+        "answer": 4,
+        "explanation": "[] creates an empty list, so type([]) returns <class 'list'>."
+    },
+    {
+        "id": 4,
+        "category": "OOP",
+        "difficulty": "medium",
+        "question": "Which method is called automatically when an object is created?",
+        "options": ["__str__", "__init__", "__new__", "__create__"],
+        "answer": 2,
+        "explanation": "__init__ is the constructor method, called automatically on object creation."
+    },
+    {
+        "id": 5,
+        "category": "DSA",
+        "difficulty": "medium",
+        "question": "What is the time complexity of binary search?",
+        "options": ["O(n)", "O(n²)", "O(log n)", "O(1)"],
+        "answer": 3,
+        "explanation": "Binary search halves the search space each time, giving O(log n) complexity."
+    }
+]
